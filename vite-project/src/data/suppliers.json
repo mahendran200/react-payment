@@ -1,0 +1,12 @@
+ [
+  {
+    "id": 1,
+    "name": "ABC Traders",
+    "bills": ["Full Payment", "Partial Payment"]
+  },
+  {
+    "id": 2,
+    "name": "XYZ Suppliers",
+    "bills": ["Full Payment", "Partial Payment"]
+  }
+]
